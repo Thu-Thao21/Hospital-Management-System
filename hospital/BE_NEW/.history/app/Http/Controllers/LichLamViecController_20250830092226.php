@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\BacSi;
+use App\Models\LichLamViec;
+use Illuminate\Http\Request;
+
+class LichLamViecController extends Controller
+{
+    public function getNgayLamViecBacSi(Request $request,$id)
+    {
+        
+    }
+}
